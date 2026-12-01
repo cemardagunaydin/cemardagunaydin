@@ -50,4 +50,85 @@ Sürdürülebilirlik mühendisiyim; ESG, karbon muhasebesi ve veri kesişiminde 
 **💻 Data & Programming**
 
 ![Python](https://skillicons.dev/icons?i=python)
-![MySQL](https://skillicons.dev/icon
+![MySQL](https://skillicons.dev/icons?i=mysql)
+![GitHub](https://skillicons.dev/icons?i=github)
+![VS Code](https://skillicons.dev/icons?i=vscode)
+
+**📈 Analytics & Sustainability**
+
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Carbon Accounting](https://img.shields.io/badge/Carbon_Accounting-20BFA9?style=for-the-badge&logo=leaflet&logoColor=white)
+![GHG Accounting](https://img.shields.io/badge/GHG_Protocol-6C4AB6?style=for-the-badge&logo=leaflet&logoColor=white)
+![ISO 14064-1](https://img.shields.io/badge/ISO-14064--1-17152B?style=for-the-badge)
+![CBAM](https://img.shields.io/badge/CBAM-20BFA9?style=for-the-badge)
+![CSRD](https://img.shields.io/badge/CSRD-6C4AB6?style=for-the-badge)
+![SBTi](https://img.shields.io/badge/SBTi-17152B?style=for-the-badge)
+
+---
+
+## 🚀 What I'm Building | Üzerinde Çalıştığım Alanlar
+
+*These are my current focus areas and project directions.*
+
+*Bunlar mevcut odak alanlarım ve geliştirmeyi hedeflediğim proje alanlarıdır.*
+
+### 🌍 Carbon Footprint Analysis | Karbon Ayak İzi Analizi
+
+Exploring structured approaches to emissions data, calculation methodologies, and carbon footprint reporting.
+
+Emisyon verileri, hesaplama metodolojileri ve karbon ayak izi raporlaması üzerine çalışmalar.
+
+### 🇪🇺 CBAM & CSRD Readiness | CBAM ve CSRD Hazırlığı
+
+Helping Turkish exporters and manufacturers organize the data and reporting needed for EU carbon and sustainability requirements.
+
+Türk ihracatçı ve üreticilerin AB karbon ve sürdürülebilirlik gerekliliklerine yönelik veri ve raporlama süreçlerini düzenlemelerine destek.
+
+### 📊 Sustainability Data Tools | Sürdürülebilirlik Veri Araçları
+
+Developing practical approaches to organize, analyze, and report sustainability data.
+
+Sürdürülebilirlik verilerinin düzenlenmesi, analiz edilmesi ve raporlanmasına yönelik araçlar.
+
+### 🐍 Data Automation | Veri Otomasyonu
+
+Using Python and SQL to improve data quality and automate repetitive analytical workflows.
+
+Veri kalitesini artırmak ve tekrarlayan analiz süreçlerini otomatikleştirmek için Python ve SQL kullanımı.
+
+### 📈 Dashboards & Reporting | Gösterge Panoları ve Raporlama
+
+Transforming complex datasets into clear insights through Excel and Power BI.
+
+Karmaşık veri setlerini Excel ve Power BI aracılığıyla anlaşılır çıktılara dönüştürmek.
+
+---
+
+## 📈 GitHub at a Glance | GitHub İstatistikleri
+
+![GitHub contribution streak](https://streak-stats.demolab.com/?user=cemardagunaydin&hide_border=true&background=0D1117&ring=20BFA9&fire=9B7EDE&currStreakLabel=20BFA9&sideLabels=E6EDF3&dates=8B949E)
+
+---
+
+## 🤝 Let's Connect | İletişim
+
+**EN**
+
+Looking for support with carbon accounting, ESG reporting, or CBAM/CSRD readiness? Visit [cemardagunaydin.com](https://cemardagunaydin.com) or get in touch.
+
+**TR**
+
+Karbon muhasebesi, ESG raporlaması veya CBAM/CSRD hazırlığı konusunda destek arıyorsan [cemardagunaydin.com](https://cemardagunaydin.com) adresini ziyaret edebilir ya da benimle iletişime geçebilirsin.
+
+[![Personal Email](https://img.shields.io/badge/Personal_Email-Contact-6C4AB6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cemardagunaydin@gmail.com)
+[![Professional Email](https://img.shields.io/badge/Professional_Email-Contact-20BFA9?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:cemarda.gunaydin@ulusmetal.com.tr)
+
+---
+
+## 🌿 Measure. Understand. Improve. | Ölç. Anla. Geliştir.
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:20BFA9,50:6C4AB6,100:17152B&height=100&section=footer)
+
+*Thanks for visiting my profile! · Profilimi ziyaret ettiğin için teşekkürler!*
